@@ -6,14 +6,18 @@
 --for design--css
 --to make it function-js
 -- in html it does not shown any syntax error but in js it shows syntax error
---in 19889 tim burnus lee invented the www and 1991 released html and 2014 html 5 released
+--in 1989 tim burnus lee invented the www and 1991 released html and 2014 html 5 released
 --html is not the case sensitive language but the attribute values are case sensitive and it accept the capital also
 -->
+
 
 <!Doctype html><!--Document type  declaration -to tell the browser this ishtml document-->
 <html><!--to tell the browser this is the html page starting -->
     <head><!--to tell thehead of the webpage    -->
         <title>My First Webpage</title><!--this is tab title-->
+        <!--to add the logo the page we use the tag named link-->
+        <link rel="icon" type ="image/x-icon" href="images/images.jpg">
+        <!--rel icon-->
     </head>
     <body style="background-color:lightgray"><!--to tell the body of the webpage and to give background color to the webpage-->
         <!---maximum heading tags are used to store important contents only-->
@@ -81,5 +85,33 @@ it is very interesting <small>i am c++</small></pre>
 <!--sub is used to make the below of a number-->
 <!--how to mention quotes in html-->
 <p>hiii we are learning html and css<q>this is a quote</q></p>
+<br>
+
+<table width="400 px">
+    <caption style="color:Red;font-size:20px"><b>My Projects</b></caption>
+    <thead style="text-align:left">
+        <tr>
+            <!-- <th>
+                s.no
+            </th> -->
+            <!--coulmn span if you dont want one column  second and first attached as one column means we use columubspan-->
+            <th colspan="2" style="width:60%;">project name</th>
+            <th>Language</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr style=""height:50px;>
+            <td>1</td>
+            <td>Doctor booking system</td>
+            <td rowspan="2">HTML, CSS, JS</td>
+        </tr>
+        <tr style="height:50px;">
+            <td>2</td>
+            <td>Gov ai</td>
+            
+        </tr>
+    </tbody>
+</table>
+
 </body>
     </html> <!--to tell the browser this is the html page ending -->
