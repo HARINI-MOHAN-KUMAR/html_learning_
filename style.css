@@ -9,9 +9,40 @@ inline--<h1 style="color:blue;">heading</h1>
 in
 }
 selector types--
+simple selector--selects elements based on name,id,class
+using tags
+combinator selector--selects elements based on a specific relationship between them
 */
-h3{
-    color:aqua;
+/*simple selector using tags*/
+h2{
+    color:chartreuse;
     font-style:italic;   
 
+}
+/*simple selector using id*/
+#welcome{
+    color:orangered;
+    font-style:italic;
+}
+/*simple selector using class*/
+.text{
+    color:blue;
+    font-style:italic;  
+
+}
+p.text{
+    color:blue;
+    font-style:italic;  
+}
+
+/* by using class we can apply the same style to multiple elements but by using id we can apply the style to only one element*/
+/*universal selector--selects all elements on the page*/
+*{
+    font-family:lucida sans;
+    font-size:20px;
+}
+/*grouping selector--selects all elements that match any of the selectors in the group*/
+h1,p,h3{
+    color:blue;
+    font-style:italic;  
 }
