@@ -8,25 +8,38 @@
 
     <title>My Webpage for CSS</title>
 
-    <style>
+   <!--internal css--> 
+   <style>
         h2 {
             color: black;
             text-align: center;
         }
     </style>
+    <link rel="stylesheet " href="style.css">
 </head>
 
 <body>
-
-    <h1 style="color: red; text-align: center; font-family: Arial;">
+<!--1. Inline CSS
+- CSS is written directly inside an HTML tag using the style attribute.
+- It is used to style a particular HTML element.
+- Example: <h1 style="color:red;">Hello</h1>
+2. Internal CSS
+- CSS is written inside the <style> tag in the HTML document.
+- It is usually placed inside the <head> section.
+- It is used to style elements on a single webpage.
+3. External CSS
+- CSS is written in a separate file with the .css extension.
+- It is connected to HTML using the <link> tag.
+- It can be used to style multiple webpages.-->
+   <!--inline css--> <h1 style="color: red; text-align: center; font-family: Arial;">
         HI HI HI
     </h1>
 
     <h2>WELCOME</h2>
 
-    <h5>This is code io</h5>
+    <h3>This is code io</h3>
 
-    <p>This is a paragraph.</p>
+    <p style="color:rgb(83, 20, 20)">This is a paragraph.</p>
 
     <a href="https://www.google.com" target="_self">
         Click here to visit Google

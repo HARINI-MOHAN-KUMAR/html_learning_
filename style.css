@@ -8,3 +8,10 @@ css is of 3 types inline,internal,external
 inline--<h1 style="color:blue;">heading</h1>
 in
 }
+selector types--
+*/
+h3{
+    color:aqua;
+    font-style:italic;   
+
+}
