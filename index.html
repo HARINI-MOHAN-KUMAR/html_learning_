@@ -147,21 +147,28 @@ it is very interesting <small>i am c++</small></pre>
 <iframe src="index1.html" width="50%" height="100" style="border:1px solid black;"></iframe>
 <!--id is a unique identifier for an element  in the above image file when i click it goes to that element-->
 <br>
-<form>
+<fieldset>
+    <legend style="color:blue;font-size:20px"><b>Personal Details</b></legend>
+<form action="index1.html">
     <label>name</label>
     <br>
 
-<input type="text">
-
+    <!--value attribute specifies the initial value of the input field-->
+<input type="text" value="harini" >
+<label>last name</label>
+<input type="text" placeholder ="mohankumar" required>
+<!--placeholder attribute specifies the hint text to display in the input field-->
 <br>
+<!--action attribute specifies where to send the form data when the form is submitted-->
 <label>password</label>
 <br>
-<input type="password">
+<input type="password" required>
 <br>
+<!--required attribute specifies that the field must be filled out-->
 <label>email    
 <br>
 </label>
-<input type="email">  
+<input type="email" required>  
 <br>  
 <label>date </label>
 <br>
@@ -169,16 +176,18 @@ it is very interesting <small>i am c++</small></pre>
 <br>
 <label>person details</label>
 <br>
-<input type="radio">
+<input type="radio" name="gender">
 <label>male</label>
-<input type="radio">    
+<input type="radio" name="gender">    
     <label>female</label>
-
+<input type="checkbox">
+<!--checkbox is used for multiple selections-->
+<label>i agree to the terms and conditions</label>
 
 <br>
 <input type="submit">
 
-
+</fieldset>
 
 </form>
 <a href="#img">Image</a>
