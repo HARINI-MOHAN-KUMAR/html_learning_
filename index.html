@@ -9,7 +9,7 @@
 --in 1989 tim burnus lee invented the www and 1991 released html and 2014 html 5 released
 --html is not the case sensitive language but the attribute values are case sensitive and it accept the capital also
 -->
-
+<!--div and span are containers-->
 
 <!Doctype html><!--Document type  declaration -to tell the browser this ishtml document-->
 <html><!--to tell the browser this is the html page starting -->
@@ -34,12 +34,15 @@ it is very interesting <small>i am c++</small></pre>
 <!--small tag is used to make the text smaller-->
         <!--pre tag is used to display text in the same format as it is written in the code-->
          <!--in html does not consider whitespace and does not display extra spaces-->
+         <div class="website-link"> 
          <h3>TO CHECK MY OWN WEBSITE</h3>
+
          <a href="https://portfolio-website-harini-mohankumar-lemon.vercel.app/"target="_self">
-         <img src="images/download.jpg" height="100" width="100" alt="my portfolio website">
+         <img src="images/download.jpg" height="40px" alt="my portfolio website">
          </a>   
+         </div>
          <!--inside the a tag we add img tag itf will enter into thatpage-->
-         <br>
+         
          <a href="mailto:mharinimohankumr@gmail.com">Email Me</a>
          <!--mailto is the attribute used to specify the email address to which the email should be sent-->
          <!--target is the attribute used to specify where to open the linked document-->
@@ -57,7 +60,8 @@ it is very interesting <small>i am c++</small></pre>
      width="300"
      alt="Web Development"
      style="border: 10px solid black;"
-     title='webdeveloper "web"'>
+     title='webdeveloper "web"'
+     id="img">
      <!--border is of 3 solid dotted dashed-->
      <!--it is in images folder>   -->
      <!-- img tag is the self taging tag noo open and closing tag-->
@@ -99,7 +103,16 @@ it is very interesting <small>i am c++</small></pre>
     
     <li>html</li>
     <li>css</li>
-    <li>js</li>
+    <li> HELLO 
+        <!--create list under another list-->
+        <ul style="list-style-type:circle;">
+            <li>hii</li>
+            <li>hello</li>
+            <li>how are you </li>
+        </ul>
+</li>
+    
+    </ul>
 </ol>
 </list>
 
@@ -128,7 +141,47 @@ it is very interesting <small>i am c++</small></pre>
         </tr>
     </tbody>
 </table>
+<br>
 
+<!-- is the inline frame-->
+<iframe src="index1.html" width="50%" height="100" style="border:1px solid black;"></iframe>
+<!--id is a unique identifier for an element  in the above image file when i click it goes to that element-->
+<br>
+<form>
+    <label>name</label>
+    <br>
+
+<input type="text">
+
+<br>
+<label>password</label>
+<br>
+<input type="password">
+<br>
+<label>email    
+<br>
+</label>
+<input type="email">  
+<br>  
+<label>date </label>
+<br>
+<input type="date">
+<br>
+<label>person details</label>
+<br>
+<input type="radio">
+<label>male</label>
+<input type="radio">    
+    <label>female</label>
+
+
+<br>
+<input type="submit">
+
+
+
+</form>
+<a href="#img">Image</a>
 
 </body>
     </html> <!--to tell the browser this is the html page ending -->
