@@ -42,7 +42,14 @@ p.text{
     font-size:20px;
 }
 /*grouping selector--selects all elements that match any of the selectors in the group*/
-h1,p,h3{
+h1,p,h3,.text,h5,#welcome{
     color:blue;
     font-style:italic;  
+}
+/*combinator selector--selects elements based on a specific relationship between them*/
+/*descendant selector--selects all elements that are descendants of a specified element*/
+#hello{
+color:purple;
+font-style:bold;
+font-size:20px;
 }
