@@ -10,15 +10,16 @@ h1{
         /* border-style: outset; */
         /* Mixed border top right bottom left */
 /* border-style:dashed double dotted solid; */
-border-style:solid;
+/* border-style:solid; */
 /* border-width:5px 10px 2px 16px; */
 /* border-width:thin;
 border-width:thick; */
-border-width:medium;
+/* border-width:medium;
 border-color:aqua red orange pink;
-border-radius: 5px 100px 10px 40px;
-/*border radius based upon corners from the left 
-
+border-radius: 5px 100px 10px 40px; */
+/* border radius based upon corners from the left 
+border shorthand */
+border:solid medium red;
 
 
 
