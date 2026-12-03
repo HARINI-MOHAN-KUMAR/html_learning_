@@ -1,6 +1,39 @@
-#heading{
-    color:800080;
-color:#ffff56;
+ /*if we use body tag it will apply to all the elements in the body tag but if we use class or id it will only apply to that specific element*/
+body{
+    color:#63238C;
+    /* opacity:50%; */
+    /* background-color: #b62727; */
+   /* background-image:url("images/images.jpg"); */
+  /* background-repeat:no-repeat; 
+ background-repeat:repeat-y; */
+
+   /* background-repeat:no-repeat; */
+   /* background-position:bottom left; */
+   /* background-attachment:fixed; */
+   /* background-attachment: scroll; */
+   /*background attachment is used to fix the background image in the page so that when we scroll the page the background image will not move*/
+    /* background-position:top left; */
+   /* background-position:top right;
+    background-position:top left;
+     background-position:bottom right; */
+      /*  */
+
+  /*background repeat the image cannot repeat the image*/
+    background:url(images/download.jpg) no-repeat right bottom scroll;
+    /*short hand we not need all in separate use only background and implemnt all that like position repeat and then scroll
+  /*without alpha value we use opacity to increase transprency of the color*/
+/* color:#2A6D75; */
+/* color:rgb(255, 0, 255); */
+/* color:rgba(207, 80, 207, 0.8); */
+/* color:hsla(31, 85%, 45%, 0.8); */
+/* color:hsl(31, 34%, 45%) */
+
+
+/*fourth in the rgba is alpha  which is used to increase transpracency of the color*/
 }
+.elem{
+    color: #2A6D75;
+}   
 /*using hexadecimal color code* 0-9 a-f
-html colorcodes.com to search html element hex code/
+html colorcodes.com to search html element hex code/*
+
