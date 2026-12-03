@@ -19,7 +19,8 @@ body{
       /*  */
 
   /*background repeat the image cannot repeat the image*/
-    background:url(images/download.jpg) no-repeat right bottom scroll;
+    background:url(images/images.jpg) no-repeat right scroll;
+    /* background:url(images/download.jpg) no-repeat center scroll; */
     /*short hand we not need all in separate use only background and implemnt all that like position repeat and then scroll
   /*without alpha value we use opacity to increase transprency of the color*/
 /* color:#2A6D75; */
