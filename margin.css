@@ -1,0 +1,22 @@
+body{
+    margin:100px;
+}
+h1{
+    /* color:blue;
+    font-style: unset;
+    font: size 20px; */
+    border:2px,dashed,red;
+    /* margin:auto; */
+    width: 200px;
+    /* margin:inherit; */
+    /*when you give margin value as inherit it will take the vaue from the parent elemnt same for all
+    /* whwn you use margin as auto you have to give width or that because it in h1 it occupy full width */
+
+    /* margin:50px 10px 70px; it can be given in whole and then separatley like left right top bottom */
+    /* margin-top:100px;
+    margin-bottom:50px;
+    
+    margin-right: 32px;
+    margin-left:20px; */
+    /* top left right bottom*/
+}
